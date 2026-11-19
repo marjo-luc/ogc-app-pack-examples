@@ -23,7 +23,7 @@ inputs:
     doc: Path to the output text file
     label: Output filename
     type: string?
-    default: output.txt
+    default: output1.txt
 
 outputs:
   - name: out
