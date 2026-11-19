@@ -14,7 +14,7 @@ $graph:
       doc: Path to the output text file
       label: Output filename
       type: string?
-      default: output.txt
+      default: output1.txt
   outputs:
     out:
       type: Directory
@@ -51,7 +51,7 @@ $graph:
       inputBinding:
         position: 2
         prefix: --output_file
-      default: output.txt
+      default: output1.txt
   outputs:
     outputs_result:
       outputBinding:
@@ -65,8 +65,8 @@ s:contributor:
   s:name: mlucas
 s:citation: https://github.com/marjo-luc/ogc-app-pack-examples.git
 s:codeRepository: https://github.com/marjo-luc/ogc-app-pack-examples.git
-s:commitHash: 365c50c0391adff8e1c20a64df1a57ae8e5055a5
-s:dateCreated: 2026-11-04
+s:commitHash: 65719e4530a2662705a8f057d438c944a3b8017b
+s:dateCreated: 2026-11-19
 s:license: https://raw.githubusercontent.com/marjo-luc/ogc-app-pack-examples/refs/heads/main/LICENSE
 s:softwareVersion: 1.0.0
 s:version: main
