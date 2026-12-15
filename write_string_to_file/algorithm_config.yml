@@ -12,6 +12,7 @@ run_command: write_string_to_file.py
 ram_min: 1 # mebibytes
 cores_min: 1
 outdir_max: 1 # mebibytes
+time_limit: k
 
 inputs:
   - name: text
