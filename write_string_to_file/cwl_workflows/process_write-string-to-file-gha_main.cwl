@@ -38,6 +38,8 @@ $graph:
       ramMin: 1
       coresMin: 1
       outdirMax: 1
+    ToolTimeLimit:
+      timelimit: 3600
   baseCommand: write_string_to_file.py
   inputs:
     text:
@@ -65,7 +67,7 @@ s:contributor:
   s:name: mlucas
 s:citation: https://github.com/marjo-luc/ogc-app-pack-examples.git
 s:codeRepository: https://github.com/marjo-luc/ogc-app-pack-examples.git
-s:commitHash: 218bbf8e70d74fab19b1edf1fef1917ceb73eb06
+s:commitHash: ddf12313b4fadd3192ad05885e5fa561aafd4481
 s:dateCreated: 2026-12-15
 s:license: https://raw.githubusercontent.com/marjo-luc/ogc-app-pack-examples/refs/heads/main/LICENSE
 s:softwareVersion: 1.0.0
