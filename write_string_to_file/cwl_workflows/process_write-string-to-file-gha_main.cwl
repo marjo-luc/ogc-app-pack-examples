@@ -65,8 +65,8 @@ s:contributor:
   s:name: mlucas
 s:citation: https://github.com/marjo-luc/ogc-app-pack-examples.git
 s:codeRepository: https://github.com/marjo-luc/ogc-app-pack-examples.git
-s:commitHash: 65719e4530a2662705a8f057d438c944a3b8017b
-s:dateCreated: 2026-11-19
+s:commitHash: 218bbf8e70d74fab19b1edf1fef1917ceb73eb06
+s:dateCreated: 2026-12-15
 s:license: https://raw.githubusercontent.com/marjo-luc/ogc-app-pack-examples/refs/heads/main/LICENSE
 s:softwareVersion: 1.0.0
 s:version: main
